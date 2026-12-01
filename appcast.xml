@@ -6,6 +6,16 @@
     <description>TorPal updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.4</title>
+      <pubDate>Tue, 01 Dec 2026 22:57:58 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<p>Download from Web Page: for a book the Internet Archive only lends, its encrypted loan copies are now listed and can be downloaded, labelled as encrypted (they open only in a reader app with a loan from archive.org).</p>]]></description>
+      <enclosure url="https://github.com/Prgramed/TorPal-releases/releases/download/v1.1.4/TorPal-1.1.4.dmg" type="application/octet-stream" sparkle:edSignature="ggks6/TbVYyJDn3fGQk5npVt6hVukzADXgNEigujqfSgpsZPuku0teRW0Q3M/FppkdEfbTiWSEVINO26VdqDCg==" length="40320224"/>
+    </item>
+    <item>
       <title>Version 1.1.3</title>
       <pubDate>Tue, 01 Dec 2026 22:49:30 +0000</pubDate>
       <sparkle:version>29</sparkle:version>
