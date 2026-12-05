@@ -6,6 +6,16 @@
     <description>TorPal updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.8</title>
+      <pubDate>Sat, 05 Dec 2026 22:08:29 +0000</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<p>Torrents: a torrent added while the list is showing is no longer drawn squashed with its name cut through.</p>]]></description>
+      <enclosure url="https://github.com/Prgramed/TorPal-releases/releases/download/v1.1.8/TorPal-1.1.8.dmg" type="application/octet-stream" sparkle:edSignature="yv+sXgckJeHSNWtRC4D6UL955fm58o/vZg3GXOQW8j/MhXT7S+vgk2CGxzSL4N0TfQXBw1BYmwn5taHOYgjXDQ==" length="40396219"/>
+    </item>
+    <item>
       <title>Version 1.1.7</title>
       <pubDate>Sat, 05 Dec 2026 21:27:56 +0000</pubDate>
       <sparkle:version>33</sparkle:version>
