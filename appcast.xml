@@ -6,6 +6,16 @@
     <description>TorPal updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.6</title>
+      <pubDate>Sat, 05 Dec 2026 21:01:33 +0000</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<p>Kill switch: web and Telegram downloads now stop and wait while the VPN is down, and carry on when it is back; Download from Web Page reads no page meanwhile. Telegram: the saved session is now kept under a key in the Keychain; you stay signed in.</p>]]></description>
+      <enclosure url="https://github.com/Prgramed/TorPal-releases/releases/download/v1.1.6/TorPal-1.1.6.dmg" type="application/octet-stream" sparkle:edSignature="KM0oLawwY6fv3rqZwmX/nY6IKs1OoERalc2Tx+PQqSEX8x8citKullAbUEhF09ThDW9XB4ABfcp44TlOmz8sCg==" length="40379711"/>
+    </item>
+    <item>
       <title>Version 1.1.5</title>
       <pubDate>Wed, 02 Dec 2026 20:23:00 +0000</pubDate>
       <sparkle:version>31</sparkle:version>
