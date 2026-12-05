@@ -6,6 +6,16 @@
     <description>TorPal updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.7</title>
+      <pubDate>Sat, 05 Dec 2026 21:27:56 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<p>Search: results that have nothing to do with the title are left out (one source answered failed searches with its most popular torrents), the right part of a film series comes first, films are not answered with episodes, and Arabic names from the Internet Archive are read correctly. Measured on the golden set: 37 of 42 in the top five (was 34).</p>]]></description>
+      <enclosure url="https://github.com/Prgramed/TorPal-releases/releases/download/v1.1.7/TorPal-1.1.7.dmg" type="application/octet-stream" sparkle:edSignature="j9I8oWKLOIXbyJ3Eam0MMxwi00mtqZnyqDmiFm7cZQ9plwuxupYxp33arC33lDCANApRHLMCjIN9uoGl8GqCBQ==" length="40395242"/>
+    </item>
+    <item>
       <title>Version 1.1.6</title>
       <pubDate>Sat, 05 Dec 2026 21:01:33 +0000</pubDate>
       <sparkle:version>32</sparkle:version>
