@@ -6,6 +6,16 @@
     <description>TorPal updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.9</title>
+      <pubDate>Sat, 05 Dec 2026 22:35:44 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<p>Settings › Search: a golden-set run now says how far it is ("Search 25 of 42"), and its report shows the gates line in full.</p>]]></description>
+      <enclosure url="https://github.com/Prgramed/TorPal-releases/releases/download/v1.1.9/TorPal-1.1.9.dmg" type="application/octet-stream" sparkle:edSignature="vIMEs9xjP/qeiRepRvtpSLa49vktigQ/RussNVvPy0/Fn84M+iCoIO4rBZoXGqNa8MT4u16O+sL7ixAlGv+/Cg==" length="40412511"/>
+    </item>
+    <item>
       <title>Version 1.1.8</title>
       <pubDate>Sat, 05 Dec 2026 22:08:29 +0000</pubDate>
       <sparkle:version>34</sparkle:version>
