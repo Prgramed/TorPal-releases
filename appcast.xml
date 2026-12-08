@@ -6,6 +6,16 @@
     <description>TorPal updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.10</title>
+      <pubDate>Tue, 08 Dec 2026 22:52:22 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.1.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[<p>The background helper no longer keeps a processor core busy at 100%. A fault in the torrent engine made one torrent's tracker timer fire in a loop when a tracker was listed both as HTTP and as UDP on the same host; it cost battery and left some of that torrent's trackers unasked. Nothing else changes.</p>]]></description>
+      <enclosure url="https://github.com/Prgramed/TorPal-releases/releases/download/v1.1.10/TorPal-1.1.10.dmg" type="application/octet-stream" sparkle:edSignature="xM2O5Yn879t6yJwkiTP0l/BuxOR6LRaQ7YmcvgoI+3zLNQQbih5fU9MWgdnFrm1p788MzqgfhWF8ZgooUvbqCA==" length="40412478"/>
+    </item>
+    <item>
       <title>Version 1.1.9</title>
       <pubDate>Sat, 05 Dec 2026 22:35:44 +0000</pubDate>
       <sparkle:version>35</sparkle:version>
